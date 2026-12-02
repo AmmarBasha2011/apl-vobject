@@ -1,0 +1,18 @@
+{
+  "name": "vobject",
+  "version": "1.0.0",
+  "title": "مكتبة vobject للغة APL",
+  "description": "vCard وiCalendar. كلمات عربية للغة APL تلف حزمة vobject.",
+  "entry": "vobject_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vobject"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vobject"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vobject"
+}
